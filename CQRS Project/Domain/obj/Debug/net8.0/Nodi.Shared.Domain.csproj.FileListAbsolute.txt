@@ -1,0 +1,12 @@
+/Users/work/Documents/Nodi/nodi-platform-backend/src/Nodi.Shared/Nodi.Shared.Domain/bin/Debug/net8.0/Nodi.Shared.Domain.deps.json
+/Users/work/Documents/Nodi/nodi-platform-backend/src/Nodi.Shared/Nodi.Shared.Domain/bin/Debug/net8.0/Nodi.Shared.Domain.dll
+/Users/work/Documents/Nodi/nodi-platform-backend/src/Nodi.Shared/Nodi.Shared.Domain/bin/Debug/net8.0/Nodi.Shared.Domain.pdb
+/Users/work/Documents/Nodi/nodi-platform-backend/src/Nodi.Shared/Nodi.Shared.Domain/obj/Debug/net8.0/Nodi.Shared.Domain.GeneratedMSBuildEditorConfig.editorconfig
+/Users/work/Documents/Nodi/nodi-platform-backend/src/Nodi.Shared/Nodi.Shared.Domain/obj/Debug/net8.0/Nodi.Shared.Domain.AssemblyInfoInputs.cache
+/Users/work/Documents/Nodi/nodi-platform-backend/src/Nodi.Shared/Nodi.Shared.Domain/obj/Debug/net8.0/Nodi.Shared.Domain.AssemblyInfo.cs
+/Users/work/Documents/Nodi/nodi-platform-backend/src/Nodi.Shared/Nodi.Shared.Domain/obj/Debug/net8.0/Nodi.Shared.Domain.csproj.CoreCompileInputs.cache
+/Users/work/Documents/Nodi/nodi-platform-backend/src/Nodi.Shared/Nodi.Shared.Domain/obj/Debug/net8.0/Nodi.Shared.Domain.sourcelink.json
+/Users/work/Documents/Nodi/nodi-platform-backend/src/Nodi.Shared/Nodi.Shared.Domain/obj/Debug/net8.0/Nodi.Shared.Domain.dll
+/Users/work/Documents/Nodi/nodi-platform-backend/src/Nodi.Shared/Nodi.Shared.Domain/obj/Debug/net8.0/refint/Nodi.Shared.Domain.dll
+/Users/work/Documents/Nodi/nodi-platform-backend/src/Nodi.Shared/Nodi.Shared.Domain/obj/Debug/net8.0/Nodi.Shared.Domain.pdb
+/Users/work/Documents/Nodi/nodi-platform-backend/src/Nodi.Shared/Nodi.Shared.Domain/obj/Debug/net8.0/ref/Nodi.Shared.Domain.dll

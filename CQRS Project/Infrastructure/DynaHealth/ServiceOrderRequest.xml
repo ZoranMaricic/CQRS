@@ -1,0 +1,92 @@
+<soapenv:Envelope xmlns:soapenv="http://schemas.xmlsoap.org/soap/envelope/" xmlns:tem="http://tempuri.org/">
+    <soapenv:Header/>
+    <soapenv:Body>
+        <tem:ExecuteRequestWithLogin>
+            <!--Optional:-->
+            <tem:version>1.0</tem:version>
+            <!--Optional:-->
+            <tem:loginName>loginName</tem:loginName>
+            <!--Optional:-->
+            <tem:password>password</tem:password>
+            <!--Optional:-->
+            <tem:functionalityName>ServiceStockRegisterSaleOrder</tem:functionalityName>
+            <!--Optional:-->
+            <tem:requestVersion>1.3</tem:requestVersion>
+            <!--Optional:-->
+            <tem:request>
+                    <![CDATA[
+                        <RegisterSaleOrderRequest version="1.5">
+                            <RegisteredBy>NODI Platform</RegisteredBy>
+                            <DeliveryMethod>670</DeliveryMethod>
+                            <StockID>103</StockID>
+                            <SaleOrderType>631</SaleOrderType>
+                            <LanguageID>1</LanguageID>
+                            <ConfirmOrder>Yes</ConfirmOrder>
+                            <SerialnumberReservation>No</SerialnumberReservation>
+                            <AllowBackOrder>Yes</AllowBackOrder>
+                            <CustomerReference>93789.0</CustomerReference>
+                            <RelatedToOrder>0</RelatedToOrder>
+                            <CustomerDeliveryAddress>0</CustomerDeliveryAddress>
+                            <DeliveryCountry>1</DeliveryCountry>
+                            <DeliveryName>T. User Admin</DeliveryName>
+                            <DeliveryContactperson/>
+                            <DeliveryStreet>Zeist</DeliveryStreet>
+                            <DeliveryHouseNumber>13</DeliveryHouseNumber>
+                            <DeliveryHouseNumberAddition/>
+                            <DeliveryZipcode>1756 VH</DeliveryZipcode>
+                            <DeliveryCity>'t Zand</DeliveryCity>
+                            <DeliveryPhone>229217150</DeliveryPhone>
+                            <DeliveryMobilePhone>653118224</DeliveryMobilePhone>
+                            <DeliveryEmail>dd@gmail.com</DeliveryEmail>
+                            <DeliveryRemark/>
+                            <DeliveryPreferredDeliveryDate>20250427</DeliveryPreferredDeliveryDate>
+                            <DeliveryMaxDeliveryDate/>
+                            <DeliveryEarliestDeliveryTime/>
+                            <DeliveryLatestDeliveryTime/>
+                            <InvoiceName/>
+                            <InvoiceContactperson/>
+                            <InvoiceStreet/>
+                            <InvoiceHouseNumber/>
+                            <InvoiceHouseNumberAddition/>
+                            <InvoiceZipcode/>
+                            <InvoiceCity/>
+                            <InvoiceEmail/>
+                            <InvoiceCountry/>
+                            <CODAmount>0</CODAmount>
+                            <CustomField1/>
+                            <CustomField2/>
+                            <Remark/>
+                            <ListOfStockSalePackage count="0"/>	
+                                <ListOfStockSaleItem count="1">
+                                    <StockSaleItem>
+                                        <ID>48151</ID>
+                                        <ReferenceID>CB-PVWM-NEKG-01</ReferenceID>
+                                        <Quantity>1</Quantity>
+                                        <PickLocationGroups>701</PickLocationGroups>
+                                        <Measurements>
+                                            <Weight>1.0</Weight>
+                                            <Volume/>
+                                            <Length>0.3</Length>
+                                            <Width>0.3</Width>
+                                            <Height>0.2</Height>
+                                        </Measurements>
+                                    </StockSaleItem>
+                                </ListOfStockSaleItem>	
+                            <ListOfOrderReference count="1">
+                                <OrderReference>
+                                    <Name>B2BCustomerRef</Name>
+                                    <Value>Careyn</Value>
+                                </OrderReference>
+                            </ListOfOrderReference>
+                            <ListOfAdditionalService count="1">
+                                <AdditionalService>
+                                <AdditionalServiceCode>COMBI</AdditionalServiceCode>
+                                </AdditionalService>
+                            </ListOfAdditionalService>
+                            <Collo>1</Collo>
+                        </RegisterSaleOrderRequest>
+                    ]]>
+            </tem:request>
+        </tem:ExecuteRequestWithLogin>
+    </soapenv:Body>
+</soapenv:Envelope>

@@ -1,0 +1,13 @@
+/Users/work/Documents/Nodi/nodi-platform-backend/src/Nodi.Shared/Nodi.Shared.Abstractions/bin/Release/net8.0/Nodi.Shared.Abstractions.deps.json
+/Users/work/Documents/Nodi/nodi-platform-backend/src/Nodi.Shared/Nodi.Shared.Abstractions/bin/Release/net8.0/Nodi.Shared.Abstractions.dll
+/Users/work/Documents/Nodi/nodi-platform-backend/src/Nodi.Shared/Nodi.Shared.Abstractions/bin/Release/net8.0/Nodi.Shared.Abstractions.pdb
+/Users/work/Documents/Nodi/nodi-platform-backend/src/Nodi.Shared/Nodi.Shared.Abstractions/obj/Release/net8.0/Nodi.Shared.Abstractions.csproj.AssemblyReference.cache
+/Users/work/Documents/Nodi/nodi-platform-backend/src/Nodi.Shared/Nodi.Shared.Abstractions/obj/Release/net8.0/Nodi.Shared.Abstractions.GeneratedMSBuildEditorConfig.editorconfig
+/Users/work/Documents/Nodi/nodi-platform-backend/src/Nodi.Shared/Nodi.Shared.Abstractions/obj/Release/net8.0/Nodi.Shared.Abstractions.AssemblyInfoInputs.cache
+/Users/work/Documents/Nodi/nodi-platform-backend/src/Nodi.Shared/Nodi.Shared.Abstractions/obj/Release/net8.0/Nodi.Shared.Abstractions.AssemblyInfo.cs
+/Users/work/Documents/Nodi/nodi-platform-backend/src/Nodi.Shared/Nodi.Shared.Abstractions/obj/Release/net8.0/Nodi.Shared.Abstractions.csproj.CoreCompileInputs.cache
+/Users/work/Documents/Nodi/nodi-platform-backend/src/Nodi.Shared/Nodi.Shared.Abstractions/obj/Release/net8.0/Nodi.Shared.Abstractions.sourcelink.json
+/Users/work/Documents/Nodi/nodi-platform-backend/src/Nodi.Shared/Nodi.Shared.Abstractions/obj/Release/net8.0/Nodi.Shared.Abstractions.dll
+/Users/work/Documents/Nodi/nodi-platform-backend/src/Nodi.Shared/Nodi.Shared.Abstractions/obj/Release/net8.0/refint/Nodi.Shared.Abstractions.dll
+/Users/work/Documents/Nodi/nodi-platform-backend/src/Nodi.Shared/Nodi.Shared.Abstractions/obj/Release/net8.0/Nodi.Shared.Abstractions.pdb
+/Users/work/Documents/Nodi/nodi-platform-backend/src/Nodi.Shared/Nodi.Shared.Abstractions/obj/Release/net8.0/ref/Nodi.Shared.Abstractions.dll

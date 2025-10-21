@@ -1,0 +1,3 @@
+/Users/work/Documents/Nodi/nodi-platform-backend/output/Nodi.Shared.Dtos.dll
+/Users/work/Documents/Nodi/nodi-platform-backend/output/Nodi.Shared.Dtos.deps.json
+/Users/work/Documents/Nodi/nodi-platform-backend/output/Nodi.Shared.Dtos.pdb

@@ -1,0 +1,12 @@
+/Users/work/Documents/Nodi/nodi-platform-backend/src/Nodi.Shared/Nodi.Shared.Events/bin/Release/net8.0/Nodi.Shared.Events.deps.json
+/Users/work/Documents/Nodi/nodi-platform-backend/src/Nodi.Shared/Nodi.Shared.Events/bin/Release/net8.0/Nodi.Shared.Events.dll
+/Users/work/Documents/Nodi/nodi-platform-backend/src/Nodi.Shared/Nodi.Shared.Events/bin/Release/net8.0/Nodi.Shared.Events.pdb
+/Users/work/Documents/Nodi/nodi-platform-backend/src/Nodi.Shared/Nodi.Shared.Events/obj/Release/net8.0/Nodi.Shared.Events.GeneratedMSBuildEditorConfig.editorconfig
+/Users/work/Documents/Nodi/nodi-platform-backend/src/Nodi.Shared/Nodi.Shared.Events/obj/Release/net8.0/Nodi.Shared.Events.AssemblyInfoInputs.cache
+/Users/work/Documents/Nodi/nodi-platform-backend/src/Nodi.Shared/Nodi.Shared.Events/obj/Release/net8.0/Nodi.Shared.Events.AssemblyInfo.cs
+/Users/work/Documents/Nodi/nodi-platform-backend/src/Nodi.Shared/Nodi.Shared.Events/obj/Release/net8.0/Nodi.Shared.Events.csproj.CoreCompileInputs.cache
+/Users/work/Documents/Nodi/nodi-platform-backend/src/Nodi.Shared/Nodi.Shared.Events/obj/Release/net8.0/Nodi.Shared.Events.sourcelink.json
+/Users/work/Documents/Nodi/nodi-platform-backend/src/Nodi.Shared/Nodi.Shared.Events/obj/Release/net8.0/Nodi.Shared.Events.dll
+/Users/work/Documents/Nodi/nodi-platform-backend/src/Nodi.Shared/Nodi.Shared.Events/obj/Release/net8.0/refint/Nodi.Shared.Events.dll
+/Users/work/Documents/Nodi/nodi-platform-backend/src/Nodi.Shared/Nodi.Shared.Events/obj/Release/net8.0/Nodi.Shared.Events.pdb
+/Users/work/Documents/Nodi/nodi-platform-backend/src/Nodi.Shared/Nodi.Shared.Events/obj/Release/net8.0/ref/Nodi.Shared.Events.dll

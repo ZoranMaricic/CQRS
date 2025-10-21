@@ -1,0 +1,3 @@
+/Users/work/Documents/Nodi/nodi-platform-backend/output/Nodi.Shared.Events.dll
+/Users/work/Documents/Nodi/nodi-platform-backend/output/Nodi.Shared.Events.deps.json
+/Users/work/Documents/Nodi/nodi-platform-backend/output/Nodi.Shared.Events.pdb

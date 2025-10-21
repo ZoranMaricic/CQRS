@@ -1,0 +1,8 @@
+{
+  "Nodi.Modules.Customers.Core, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null": "\/Users\/work\/Documents\/Nodi\/nodi-platform-backend\/src\/Modules\/Customers\/Nodi.Modules.Customers.Core",
+  "Nodi.Shared.Abstractions, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null": "\/Users\/work\/Documents\/Nodi\/nodi-platform-backend\/src\/Nodi.Shared\/Nodi.Shared.Abstractions",
+  "Nodi.Shared.Domain, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null": "\/Users\/work\/Documents\/Nodi\/nodi-platform-backend\/src\/Nodi.Shared\/Nodi.Shared.Domain",
+  "Nodi.Shared.Dtos, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null": "\/Users\/work\/Documents\/Nodi\/nodi-platform-backend\/src\/Nodi.Shared\/Nodi.Shared.Dtos",
+  "Nodi.Shared.Events, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null": "\/Users\/work\/Documents\/Nodi\/nodi-platform-backend\/src\/Nodi.Shared\/Nodi.Shared.Events",
+  "Nodi.Shared.Tests, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null": "\/Users\/work\/Documents\/Nodi\/nodi-platform-backend\/src\/Nodi.Shared\/Nodi.Shared.Tests"
+}

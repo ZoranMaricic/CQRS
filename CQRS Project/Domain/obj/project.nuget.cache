@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "dgSpecHash": "H1ti32W73iI=",
+  "success": true,
+  "projectFilePath": "/Users/work/Documents/Nodi/nodi-platform-backend/src/Nodi.Shared/Nodi.Shared.Domain/Nodi.Shared.Domain.csproj",
+  "expectedPackageFiles": [
+    "/Users/work/.nuget/packages/microsoft.netcore.app.ref/8.0.11/microsoft.netcore.app.ref.8.0.11.nupkg.sha512",
+    "/Users/work/.nuget/packages/microsoft.aspnetcore.app.ref/8.0.11/microsoft.aspnetcore.app.ref.8.0.11.nupkg.sha512"
+  ],
+  "logs": []
+}
